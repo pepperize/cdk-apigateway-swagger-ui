@@ -3565,11 +3565,11 @@ jackspeak@^3.1.2:
     "@pkgjs/parseargs" "^0.11.0"
 
 jest-cdk-snapshot@^2.3.6:
-  version "2.3.6"
-  resolved "https://registry.yarnpkg.com/jest-cdk-snapshot/-/jest-cdk-snapshot-2.3.6.tgz#4d0e9096b9fd938d1894b78eca443f5edfb8f89a"
-  integrity sha512-5YIhd7lIKDtnYcC2b1IQ/xBnBmtxLWweyhBvomFejYHVo0CTxxLzrotSuGmgd9TYQlA3XjZNTQz6CEvushL/Xg==
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/jest-cdk-snapshot/-/jest-cdk-snapshot-2.4.0.tgz#f9e1e589605d3f3296a9f6a020d12a494c13a3e3"
+  integrity sha512-VyTXH77qlBIYTT2V8Dc+vpR587lun11gqTtFuizhoZdNW2Fo+B4kqmxMaTUOFP7mqJTBuQb+wSwbjCdQc+Kk4g==
   dependencies:
-    js-yaml "^3.13.1"
+    js-yaml "^3.15.2"
 
 jest-changed-files@30.5.1:
   version "30.5.1"
@@ -3938,10 +3938,10 @@ js-tokens@^4.0.0:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
-js-yaml@^3.13.1:
-  version "3.15.2"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.15.2.tgz#3f83823ac6be17f570f23b2ecdef3777ff5ea364"
-  integrity sha512-6EuL879VkRA+1Cz578mKMiKvjPNEuk6+r1JaFzoSWejZmtf7xWbIyw1e3KkxlkzTIt9Taw6JBhEppG7utc1P+w==
+js-yaml@^3.13.1, js-yaml@^3.15.2:
+  version "3.15.3"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.15.3.tgz#03657a64a63c779ecea31c2a9d737cb8a3dede87"
+  integrity sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
